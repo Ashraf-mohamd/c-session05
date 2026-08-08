@@ -1,0 +1,14 @@
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\bin\Debug\net8.0\My First Project.exe
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\bin\Debug\net8.0\My First Project.deps.json
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\bin\Debug\net8.0\My First Project.runtimeconfig.json
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\bin\Debug\net8.0\My First Project.dll
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\bin\Debug\net8.0\My First Project.pdb
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.AssemblyInfoInputs.cache
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.AssemblyInfo.cs
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.csproj.CoreCompileInputs.cache
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.dll
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\refint\My First Project.dll
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.pdb
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\My First Project.genruntimeconfig.cache
+D:\Route_ASP.NET\C#Basics02\Session 02 C#\My First Project\obj\Debug\net8.0\ref\My First Project.dll
